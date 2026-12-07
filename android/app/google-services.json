@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "157091242706",
+    "project_id": "crud-a7986",
+    "storage_bucket": "crud-a7986.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:157091242706:android:d60926b638acbe15c0030b",
+        "android_client_info": {
+          "package_name": "com.example.labexam_loremas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZbACEdVIgJS2UjIqVEU_sWRNzhIodD0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
